@@ -298,7 +298,7 @@ class RRuleGenerator extends StatelessWidget {
                               return Row(
                                 children: [
                                   SizedBox(
-                                    width: 30,
+                                    width: 90,
                                     child: buildElement(
                                       style: config.labelStyle,
                                       child: IntervalPicker(
